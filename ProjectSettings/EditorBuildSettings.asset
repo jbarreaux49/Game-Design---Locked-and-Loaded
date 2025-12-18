@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/StartScene.unity
+    guid: 861481f398f4f22278856e440c2b214c
+  - enabled: 1
+    path: Assets/Scenes/MainScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/GameOver.unity
+    guid: 1adcd93f9ea0cb747809707f59bce80a
+  - enabled: 1
+    path: Assets/Scenes/floor2.unity
+    guid: a3cbcb08bc3feec47ae4b4ebf02ae247
+  - enabled: 1
+    path: Assets/Scenes/endgame.unity
+    guid: 0a1a8f8af507a904791bdf1106f4cca7
+  - enabled: 1
+    path: Assets/Scenes/floor2Right.unity
+    guid: 4677059197500264b9d19f59e6ce4e8c
+  - enabled: 1
+    path: Assets/Scenes/floor2cave.unity
+    guid: 16222373846c68f4db9d4896dccc7b88
+  - enabled: 1
+    path: Assets/Scenes/Boss.unity
+    guid: 2ecdaced3a32b2249b5552d4ed692750
+  - enabled: 1
+    path: Assets/Scenes/floor3.unity
+    guid: b1c165717823dd84ea7ac9c08a50954c
+  - enabled: 1
+    path: Assets/Scenes/END.unity
+    guid: eac996c0e69f11945ba8134b2bf6e456
+  m_configObjects: {}

@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Tooltip
+  - Wall
+  - EnemyWall
+  - Enemy
+  - Interactible
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - Personne
+  - SolidObjects
+  - Enemy
+  - Props
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background1
+    uniqueID: 746908425
+    locked: 0
+  - name: Background2
+    uniqueID: 3119883265
+    locked: 0
+  - name: BackGround3
+    uniqueID: 2192567031
+    locked: 0
+  - name: BackGround4
+    uniqueID: 4293452007
+    locked: 0
+  - name: Background5
+    uniqueID: 2028155485
+    locked: 0
+  - name: up
+    uniqueID: 1196224335
+    locked: 0
+  - name: npcunder
+    uniqueID: 2952010085
+    locked: 0
+  - name: player
+    uniqueID: 3832697019
+    locked: 0
+  - name: solidup
+    uniqueID: 1499429135
+    locked: 0
